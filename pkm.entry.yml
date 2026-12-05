@@ -1,0 +1,12 @@
+# 知识资产声明 —— audio-separator 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: audio-separator
+role: 音频分离工具 —— 基于 Demucs（以及 BS-RoFormer）的人声/伴奏分离桌面应用，附批量处理与 Web 服
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
